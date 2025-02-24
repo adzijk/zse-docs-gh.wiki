@@ -10,4 +10,5 @@ To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
 ```javadoc *.java```
 
 ### Wynik
-![image](https://github.com/user-attachments/assets/1512fa64-9e22-491d-ac07-d764af275074)
+![image](https://github.com/user-attachments/assets/badd2531-717d-4388-9068-6c6cd6b057db)
+![image](https://github.com/user-attachments/assets/587f182e-6398-4f9b-92d1-2073bf4636e0)
