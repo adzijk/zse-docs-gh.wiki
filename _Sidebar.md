@@ -1,0 +1,6 @@
+- [Spis treści](https://github.com/adzijk/zse-docs-gh/wiki/Spis-tre%C5%9Bci)
+   - [JavaDoc](https://github.com/adzijk/zse-docs-gh/wiki/JavaDoc)
+   - [PyDoc](https://github.com/adzijk/zse-docs-gh/wiki/PyDoc)
+   - [Sphinx](https://github.com/adzijk/zse-docs-gh/wiki/Sphinx)
+   - [phpDocumentor](https://github.com/adzijk/zse-docs-gh/wiki/phpDocumentator)
+   - [Autor](https://github.com/adzijk/zse-docs-gh/wiki/Autor)
